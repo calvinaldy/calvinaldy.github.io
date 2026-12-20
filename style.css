@@ -41,6 +41,18 @@ h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
 mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 22%,#000 78%,transparent 100%);
 mask-composite:intersect}
 
+/* stats */
+.stats-band{background:#0A0A0A;border-top:1px solid #222}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px 32px;padding-top:40px;padding-bottom:48px}
+.stat{border-left:2px solid #C9A45C;padding-left:18px}
+.stat-n{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:60px;line-height:1;color:#E2C98F}
+.stat-l{margin:8px 0 0;font-size:14.5px;line-height:1.4;color:#DAD5CB}
+
+/* reveal on scroll */
+.anim .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.anim .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.anim .reveal{opacity:1;transform:none;transition:none}}
+
 /* sections */
 .light{background:#F6F3EC}
 .sand{background:#EFEBE2}
@@ -65,6 +77,26 @@ section h2{margin:0;font-size:44px;line-height:1.1}
 .service .num{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:600;line-height:1;color:#B08A3E}
 .service h3{margin:14px 0 0;font-size:19px;font-weight:500;line-height:1.35}
 .service p{margin:8px 0 0;font-size:15px;line-height:1.6;color:#4A4A4A}
+
+.lead{margin:12px 0 32px;max-width:620px;font-size:17px;line-height:1.6;color:#4A4A4A}
+
+.industries{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.industry{padding:22px 24px;background:#fff;border:1px solid #E3DDD0;border-radius:12px;transition:border-color .2s,transform .2s}
+.industry:hover{border-color:#C9A45C}
+.industry-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.industry h3{margin:0;font-size:18px;font-weight:500}
+.industry-count{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:600;line-height:1;color:#7D5F25}
+.bar{margin:14px 0 0;height:6px;border-radius:999px;background:#EFE9DC;overflow:hidden}
+.bar-fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#B08A3E,#E2C98F)}
+.industry-types{margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#4A4A4A}
+
+#klien .lead{margin-bottom:32px}
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.client{padding:24px;background:#0F0F0F;border-radius:12px;color:#F6F3EC}
+.client h3{margin:0;font-size:18px;font-weight:500;line-height:1.35}
+.client-note{margin:6px 0 0;font-size:14px;color:#E2C98F}
+.client-tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.pill{padding:6px 12px;border:1px solid #4A4436;border-radius:999px;font-size:13px;color:#DAD5CB}
 
 #proyek h2{margin-bottom:28px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
@@ -92,6 +124,8 @@ section h2{margin:0;font-size:44px;line-height:1.1}
 .footer{margin:64px 0 0;padding-top:24px;border-top:1px solid #222;font-size:13px;color:#A8A397}
 
 @media (max-width:640px){
+.stat-n{font-size:48px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 section h2{font-size:36px}
 .h2s{font-size:30px}
 .pad,.about{padding-top:64px;padding-bottom:64px}
