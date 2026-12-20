@@ -60,7 +60,7 @@ section h2{margin:0;font-size:44px;line-height:1.1}
 .fact dd{margin:4px 0 0;font-size:15.5px;line-height:1.45}
 
 #layanan h2{margin-bottom:28px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;border-top:1px solid #DDD5C5}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 32px;border-top:1px solid #DDD5C5}
 .service{padding:26px 0;border-bottom:1px solid #DDD5C5}
 .service .num{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:600;line-height:1;color:#B08A3E}
 .service h3{margin:14px 0 0;font-size:19px;font-weight:500;line-height:1.35}

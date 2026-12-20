@@ -1,4 +1,4 @@
-# Portofolio Calvin Aldy Medi
+# Portofolio Calvin Aldy
 
 Website portofolio dua bahasa (Indonesia / English), siap dipasang di GitHub Pages.
 
