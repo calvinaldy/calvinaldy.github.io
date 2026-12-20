@@ -8,13 +8,13 @@ Website portofolio dua bahasa (Indonesia / English), siap dipasang di GitHub Pag
 - `style.css`: tampilan (warna, huruf, jarak)
 - `content.js`: **semua teks portofolio**, versi ID dan EN
 - `app.js`: tombol ganti bahasa ID/EN
-- `logo.svg` dan `potret-calvin.jpg`: logo dan foto
+- `logo.svg` dan `foto-calvin.jpg`: logo dan foto
 
 ## Cara memperbarui isi
 
 1. Buka `content.js`.
 2. Ubah teks di bagian `id` (Bahasa Indonesia) dan `en` (English).
-3. Untuk menambah pengalaman, proyek, keahlian, atau sertifikat, salin satu baris `{ ... }` di daftar yang sesuai, tempel di bawahnya, lalu ganti isinya.
+3. Untuk menambah layanan, proyek, keahlian, atau sertifikat, salin satu baris `{ ... }` di daftar yang sesuai, tempel di bawahnya, lalu ganti isinya.
 4. Simpan dan commit. GitHub Pages memperbarui website dalam beberapa menit.
 
 ## Link bahasa

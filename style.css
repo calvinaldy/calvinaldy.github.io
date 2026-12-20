@@ -34,7 +34,12 @@ h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
 .btn-line{border:1px solid #5A5547;color:#F6F3EC}
 .btn-line:hover{border-color:#C9A45C;color:#F6F3EC}
 .hero-photo{flex:1 1 320px;max-width:430px}
-.hero-photo img{display:block;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 55% 40%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 80% 90% at 55% 40%,#000 62%,transparent 100%)}
+.hero-photo{max-width:400px}
+.hero-photo img{display:block;width:100%;height:auto;
+-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 22%,#000 78%,transparent 100%);
+-webkit-mask-composite:source-in;
+mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 22%,#000 78%,transparent 100%);
+mask-composite:intersect}
 
 /* sections */
 .light{background:#F6F3EC}
@@ -54,13 +59,12 @@ section h2{margin:0;font-size:44px;line-height:1.1}
 .fact dt{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#7D5F25}
 .fact dd{margin:4px 0 0;font-size:15.5px;line-height:1.45}
 
-#pengalaman h2{margin-bottom:24px}
-.exp{display:flex;flex-wrap:wrap;gap:6px 40px;padding:26px 0;border-top:1px solid #DDD5C5}
-.exp .date{flex:0 0 210px;margin:0;font-size:14.5px;font-weight:500;color:#7D5F25}
-.exp .body{flex:1 1 380px;min-width:0}
-.exp h3{margin:0;font-size:21px;font-weight:500}
-.exp .org{margin:4px 0 0;font-size:15.5px;color:#555}
-.exp .desc{margin:10px 0 0;max-width:640px;font-size:16px;line-height:1.65;color:#333}
+#layanan h2{margin-bottom:28px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;border-top:1px solid #DDD5C5}
+.service{padding:26px 0;border-bottom:1px solid #DDD5C5}
+.service .num{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:600;line-height:1;color:#B08A3E}
+.service h3{margin:14px 0 0;font-size:19px;font-weight:500;line-height:1.35}
+.service p{margin:8px 0 0;font-size:15px;line-height:1.6;color:#4A4A4A}
 
 #proyek h2{margin-bottom:28px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
@@ -69,8 +73,8 @@ section h2{margin:0;font-size:44px;line-height:1.1}
 .card h3{margin:4px 0 0;font-size:19px;font-weight:500;line-height:1.35}
 .card p{margin:0;font-size:15px;line-height:1.6;color:#4A4A4A}
 
-.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px}
-.three h2{margin-bottom:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px 64px}
+.two h2{margin-bottom:16px}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{padding:8px 14px;border:1px solid #CFC6B3;border-radius:999px;font-size:14px;background:#fff}
 .item{padding:13px 0;border-bottom:1px solid #DDD5C5}
@@ -93,5 +97,4 @@ section h2{font-size:36px}
 .pad,.about{padding-top:64px;padding-bottom:64px}
 .pad-b{padding-bottom:64px}
 .hero-text{padding-bottom:24px}
-.exp .date{flex-basis:100%}
 }

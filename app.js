@@ -27,12 +27,10 @@
       d.append(el('dt', null, f.k), el('dd', null, f.v));
       return d;
     });
-    fill('exp', t.exp, function (e) {
-      var row = el('div', 'exp');
-      var body = el('div', 'body');
-      body.append(el('h3', null, e.role), el('p', 'org', e.org), el('p', 'desc', e.desc));
-      row.append(el('p', 'date', e.date), body);
-      return row;
+    fill('services', t.services, function (s, i) {
+      var d = el('div', 'service');
+      d.append(el('p', 'num', String(i + 1).padStart(2, '0')), el('h3', null, s.title), el('p', null, s.desc));
+      return d;
     });
     fill('proj', t.proj, function (p) {
       var a = el('article', 'card');
@@ -43,11 +41,6 @@
     fill('certs', t.certs, function (c) {
       var d = el('div', 'item');
       d.append(el('p', 'name', c.name), el('p', 'meta', c.org + ' · ' + c.year));
-      return d;
-    });
-    fill('edu', t.edu, function (e) {
-      var d = el('div', 'item');
-      d.append(el('p', 'name', e.deg), el('p', 'meta', e.school + ' · ' + e.year));
       return d;
     });
 
